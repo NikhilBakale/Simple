@@ -1,0 +1,30 @@
+\begin{table}[h]
+\centering
+\caption{Quantitative Evaluation of Grayscale RGB-IR Fusion}
+\label{tab:gray_fusion_metrics}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Metric Category} & \textbf{Metric} & \textbf{Value} \\
+\hline
+\hline
+\multirow{4}{*}{Structural Quality} & SSIM (vs RGB Gray) & 0.5916 \\
+                                         & SSIM (vs IR) & 0.3187 \\
+                                         & PSNR (vs RGB Gray) & 13.59 dB \\
+                                         & PSNR (vs IR) & 11.39 dB \\
+\hline
+\multirow{4}{*}{Information Theory} & MI (RGB) & 0.8676 \\
+                                         & MI (IR) & 0.4074 \\
+                                         & MI Total & 1.2750 \\
+                                         & Entropy (Fused) & 7.5503 \\
+\hline
+\multirow{2}{*}{Edge Quality} & $Q^{AB/F}$ & 0.6394 \\
+                                         & Edge Intensity & 69.94 \\
+\hline
+\multirow{2}{*}{Visual Quality} & Spatial Frequency & 8.1365 \\
+                                         & Average Gradient & 4.1713 \\
+\hline
+\multirow{2}{*}{Overall} & Fusion Factor & 0.3609 \\
+                                         & Overall Score & 0.5240 (F) \\
+\hline
+\end{tabular}
+\end{table}

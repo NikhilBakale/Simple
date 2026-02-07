@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-01-19T19:31:21.758080",
+  "input_images": {
+    "rgb": "rgb2.jpg",
+    "ir": "ir2.jpg"
+  },
+  "results": [
+    {
+      "model_name": "yolov8x",
+      "model_description": "YOLOv8-X (Extra Large)",
+      "processing_time": 1.1700654029846191,
+      "total_time": 1.1760814189910889,
+      "output_file": "rgb2_yolov8x_fused.png",
+      "success": true
+    },
+    {
+      "model_name": "yolov8l",
+      "model_description": "YOLOv8-L (Large)",
+      "processing_time": 0.7699148654937744,
+      "total_time": 0.7764480113983154,
+      "output_file": "rgb2_yolov8l_fused.png",
+      "success": true
+    },
+    {
+      "model_name": "yolov8m",
+      "model_description": "YOLOv8-M (Medium)",
+      "processing_time": 0.8003723621368408,
+      "total_time": 0.8069357872009277,
+      "output_file": "rgb2_yolov8m_fused.png",
+      "success": true
+    },
+    {
+      "model_name": "deeplabv3_resnet101",
+      "model_description": "DeepLabV3-ResNet101 (Best Quality)",
+      "processing_time": 9.8168785572052,
+      "total_time": 9.82090973854065,
+      "output_file": "rgb2_deeplabv3_resnet101_fused.png",
+      "success": true
+    },
+    {
+      "model_name": "deeplabv3_resnet50",
+      "model_description": "DeepLabV3-ResNet50 (Balanced)",
+      "processing_time": 5.48112940788269,
+      "total_time": 5.487191438674927,
+      "output_file": "rgb2_deeplabv3_resnet50_fused.png",
+      "success": true
+    },
+    {
+      "model_name": "deeplabv3_mobilenet",
+      "model_description": "DeepLabV3-MobileNet (Fast)",
+      "processing_time": 1.1101884841918945,
+      "total_time": 1.116302251815796,
+      "output_file": "rgb2_deeplabv3_mobilenet_fused.png",
+      "success": true
+    }
+  ]
+}

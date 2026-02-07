@@ -1,0 +1,46 @@
+{
+  "test_images": {
+    "rgb": "rgb2.jpg",
+    "ir": "ir2.jpg"
+  },
+  "results": {
+    "sift": {
+      "rgb_features": 5000,
+      "ir_features": 1055,
+      "good_matches": 8,
+      "detection": 0.581,
+      "matching": 0.276,
+      "total": 1.462
+    },
+    "orb": {
+      "rgb_features": 5000,
+      "ir_features": 3070,
+      "good_matches": 5,
+      "detection": 0.292,
+      "matching": 0.067,
+      "total": 0.95
+    },
+    "akaze": {
+      "rgb_features": 4599,
+      "ir_features": 1338,
+      "good_matches": 18,
+      "detection": 0.327,
+      "matching": 0.029,
+      "total": 0.932
+    },
+    "brisk": {
+      "rgb_features": 18488,
+      "ir_features": 1624,
+      "good_matches": 20,
+      "detection": 0.476,
+      "matching": 0.134,
+      "total": 1.206
+    }
+  },
+  "ranking": [
+    "akaze",
+    "orb",
+    "brisk",
+    "sift"
+  ]
+}

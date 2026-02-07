@@ -11,6 +11,9 @@ opencv-contrib-python>=4.5.0
 torch>=1.9.0
 torchvision>=0.10.0
 
+# YOLOv8 for fast segmentation (optional - 5-10x faster than DeepLab)
+ultralytics>=8.0.0
+
 # Notes:
 # - For CPU-only PyTorch, install with the PyTorch CPU index (see https://pytorch.org)
 # - If you don't need deep learning features, you can omit `torch`/`torchvision`.

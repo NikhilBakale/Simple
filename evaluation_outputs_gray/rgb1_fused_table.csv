@@ -1,0 +1,15 @@
+Metric Category,Metric,Value
+Structural Quality,SSIM (vs RGB Gray),0.9217
+Structural Quality,SSIM (vs IR),0.4732
+Structural Quality,PSNR (vs RGB Gray),27.14 dB
+Structural Quality,PSNR (vs IR),15.28 dB
+Information Theory,MI (RGB),2.2212
+Information Theory,MI (IR),0.4960
+Information Theory,MI Total,2.7172
+Information Theory,Entropy (Fused),6.7557
+Edge Quality,Q^AB/F,0.8373
+Edge Quality,Edge Intensity,36.32
+Visual Quality,Spatial Frequency,5.7948
+Visual Quality,Average Gradient,2.6355
+Overall,Fusion Factor,0.6349
+Overall,Overall Score,0.6909 (B)

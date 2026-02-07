@@ -41,7 +41,7 @@ class SegmentFeatureFusion:
     _cached_device = None
     _cached_model_name = None
     
-    def __init__(self, config: Dict = None, use_gpu: bool = True, use_fast_mode: bool = False, model_name: str = 'deeplabv3_resnet101'):
+    def __init__(self, config: Dict = None, use_gpu: bool = True, use_fast_mode: bool = False, model_name: str = 'deeplabv3_resnet101', use_compile: bool = False):
         """
         Initialize Segment Feature Fusion.
         
@@ -50,7 +50,8 @@ class SegmentFeatureFusion:
             use_gpu: Use GPU if available
             use_fast_mode: Use faster fallback segmentation (no deep learning)
             model_name: CNN model to use ('deeplabv3_resnet101', 'deeplabv3_resnet50', 
-                       'fcn_resnet101', 'fcn_resnet50', 'deeplabv3_mobilenet')
+                       'fcn_resnet101', 'fcn_resnet50', 'deeplabv3_mobilenet', 'yolov8')
+            use_compile: Use torch.compile() for 30% speedup (PyTorch 2.0+)
         """
         self.config = config or {
             'seg_threshold': 0.5,
@@ -63,6 +64,7 @@ class SegmentFeatureFusion:
         
         self.use_fast_mode = use_fast_mode
         self.model_name = model_name
+        self.use_compile = use_compile
         self.device = 'cuda' if (use_gpu and torch.cuda.is_available() and TORCH_AVAILABLE) else 'cpu'
         self.model = None
         
@@ -85,6 +87,38 @@ class SegmentFeatureFusion:
         
         print(f"Loading {self.model_name} segmentation model on {self.device}...")
         print("  (First load will download pretrained weights, ~50-250MB)")
+        
+        # Check for YOLOv8
+        if self.model_name.startswith('yolov8'):
+            try:
+                from ultralytics import YOLO
+                print(f"  Loading {self.model_name} (ultralytics YOLOv8-seg)...")
+                # Map model names
+                yolo_model_map = {
+                    'yolov8': 'yolov8x-seg.pt',
+                    'yolov8x': 'yolov8x-seg.pt',
+                    'yolov8l': 'yolov8l-seg.pt',
+                    'yolov8m': 'yolov8m-seg.pt',
+                    'yolov8s': 'yolov8s-seg.pt',
+                    'yolov8n': 'yolov8n-seg.pt'
+                }
+                model_file = yolo_model_map.get(self.model_name, 'yolov8x-seg.pt')
+                self.model = YOLO(model_file)
+                self.model.to(self.device)
+                
+                # Cache the model
+                SegmentFeatureFusion._cached_model = self.model
+                SegmentFeatureFusion._cached_device = self.device
+                SegmentFeatureFusion._cached_model_name = self.model_name
+                
+                self.object_categories = 'yolo'
+                print(f"  ✓ Loaded {self.model_name} (YOLO-seg - 5-10x faster than DeepLab)")
+                print(f"  Model ready on {self.device} (80 COCO classes)")
+                return
+            except ImportError:
+                print("  ⚠ ultralytics not installed. Install with: pip install ultralytics")
+                print("  Falling back to DeepLabV3-ResNet50...")
+                self.model_name = 'deeplabv3_resnet50'
         
         # Model selection with detailed configurations
         try:
@@ -139,6 +173,19 @@ class SegmentFeatureFusion:
         
         self.model.to(self.device)
         self.model.eval()
+        
+        # Apply torch.compile for speedup (PyTorch 2.0+)
+        if self.use_compile:
+            try:
+                import torch
+                if hasattr(torch, 'compile'):
+                    print("  Applying torch.compile() optimization...")
+                    self.model = torch.compile(self.model, mode="reduce-overhead")
+                    print("  ✓ Model compiled (expect 20-30% speedup)")
+                else:
+                    print("  ⚠ torch.compile not available (requires PyTorch 2.0+)")
+            except Exception as e:
+                print(f"  ⚠ torch.compile failed: {e}")
         
         # Cache the model
         SegmentFeatureFusion._cached_model = self.model
@@ -195,6 +242,10 @@ class SegmentFeatureFusion:
         if self.use_fast_mode or not TORCH_AVAILABLE or self.model is None:
             return self._fallback_segmentation(rgb)
         
+        # Handle YOLOv8
+        if self.object_categories == 'yolo':
+            return self._segment_with_yolo(rgb)
+        
         h, w = rgb.shape[:2]
         
         # Enhanced preprocessing for better segmentation
@@ -215,7 +266,7 @@ class SegmentFeatureFusion:
         # Run segmentation with mixed precision for faster inference
         with torch.no_grad():
             if self.device == 'cuda':
-                with torch.cuda.amp.autocast():
+                with torch.amp.autocast(device_type='cuda', dtype=torch.float16):
                     output = self.model(input_tensor)['out'][0]
             else:
                 output = self.model(input_tensor)['out'][0]
@@ -259,11 +310,75 @@ class SegmentFeatureFusion:
         }
         
         return object_mask, info
+    
+    def _segment_with_yolo(self, rgb: np.ndarray) -> Tuple[np.ndarray, Dict]:
+        """
+        Segment using YOLOv8-seg model (much faster than DeepLab).
+        
+        Args:
+            rgb: RGB image (H, W, 3)
+            
+        Returns:
+            Binary object mask (H, W) and segmentation info
+        """
+        h, w = rgb.shape[:2]
+        
+        # Run YOLOv8 inference
+        results = self.model(rgb, verbose=False, device=self.device)
+        
+        # Extract masks
+        object_mask = np.zeros((h, w), dtype=np.uint8)
+        num_objects = 0
+        
+        if results[0].masks is not None:
+            masks = results[0].masks.data.cpu().numpy()
+            num_objects = len(masks)
+            
+            # Combine all detected object masks
+            for mask in masks:
+                # Resize mask to image size if needed
+                if mask.shape != (h, w):
+                    mask_resized = cv2.resize(mask, (w, h), interpolation=cv2.INTER_LINEAR)
+                else:
+                    mask_resized = mask
+                
+                # Threshold and add to combined mask
+                mask_binary = (mask_resized > 0.5).astype(np.uint8)
+                object_mask = np.logical_or(object_mask, mask_binary).astype(np.uint8)
+        
+        # Light morphological cleanup
+        kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5))
+        object_mask = cv2.morphologyEx(object_mask, cv2.MORPH_CLOSE, kernel)
+        
+        info = {
+            'num_objects': num_objects,
+            'object_categories': 'yolo_coco',
+            'object_pixel_ratio': float(np.sum(object_mask)) / (h * w)
+        }
+        
+        return object_mask, info
 
     def segment_ir_mask(self, ir: np.ndarray) -> np.ndarray:
-        """Derive an IR-based mask using the fast fallback segmentation on IR."""
-        ir_rgb = cv2.cvtColor(ir, cv2.COLOR_GRAY2RGB)
-        ir_mask, _ = self._fallback_segmentation(ir_rgb)
+        """Derive an IR-based mask using simple thresholding for IR (faster fallback)."""
+        # For IR images, use simpler thresholding approach
+        # IR is already grayscale, use adaptive thresholding
+        ir_uint8 = ir.astype(np.uint8)
+        
+        # Apply CLAHE to enhance IR contrast
+        clahe = cv2.createCLAHE(clipLimit=3.0, tileGridSize=(8, 8))
+        ir_enhanced = clahe.apply(ir_uint8)
+        
+        # Use adaptive thresholding to find bright regions (potential objects)
+        thresh = cv2.adaptiveThreshold(ir_enhanced, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
+                                      cv2.THRESH_BINARY, 15, -5)
+        
+        # Morphological operations
+        kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7))
+        thresh = cv2.morphologyEx(thresh, cv2.MORPH_CLOSE, kernel, iterations=2)
+        
+        # Convert to binary mask
+        ir_mask = (thresh > 0).astype(np.uint8)
+        
         return ir_mask
     
     def _fallback_segmentation(self, rgb: np.ndarray) -> Tuple[np.ndarray, Dict]:
@@ -534,7 +649,8 @@ def process_batch(rgb_dir: Path, ir_dir: Path, output_dir: Path, config: Dict = 
     use_fast = config.get('use_fast_mode', False) if config else False
     use_gpu = config.get('use_gpu', True) if config else True
     model_name = config.get('model_name', 'deeplabv3_resnet101') if config else 'deeplabv3_resnet101'
-    fusion = SegmentFeatureFusion(config, use_gpu=use_gpu, use_fast_mode=use_fast, model_name=model_name)
+    use_compile = config.get('use_compile', False) if config else False
+    fusion = SegmentFeatureFusion(config, use_gpu=use_gpu, use_fast_mode=use_fast, model_name=model_name, use_compile=use_compile)
     
     rgb_files = sorted(rgb_dir.glob('*.jpg')) + sorted(rgb_dir.glob('*.png'))
     ir_files = sorted(ir_dir.glob('*.jpg')) + sorted(ir_dir.glob('*.png'))
@@ -589,7 +705,8 @@ def process_single(rgb_path: Path, ir_path: Path, output_dir: Path, config: Dict
     use_fast = config.get('use_fast_mode', False) if config else False
     use_gpu = config.get('use_gpu', True) if config else True
     model_name = config.get('model_name', 'deeplabv3_resnet101') if config else 'deeplabv3_resnet101'
-    fusion = SegmentFeatureFusion(config, use_gpu=use_gpu, use_fast_mode=use_fast, model_name=model_name)
+    use_compile = config.get('use_compile', False) if config else False
+    fusion = SegmentFeatureFusion(config, use_gpu=use_gpu, use_fast_mode=use_fast, model_name=model_name, use_compile=use_compile)
     
     print(f"Processing: {rgb_path.name} + {ir_path.name}")
     
@@ -622,8 +739,11 @@ def main():
     parser.add_argument('--fast', action='store_true', help='Use fast mode (no deep learning, 10x faster)')
     parser.add_argument('--model', type=str, default='deeplabv3_resnet101',
                        choices=['deeplabv3_resnet101', 'deeplabv3_resnet50', 'fcn_resnet101', 
-                               'fcn_resnet50', 'deeplabv3_mobilenet'],
-                       help='CNN model for segmentation (default: deeplabv3_resnet101 for best quality)')
+                               'fcn_resnet50', 'deeplabv3_mobilenet',
+                               'yolov8', 'yolov8x', 'yolov8l', 'yolov8m', 'yolov8s', 'yolov8n'],
+                       help='Segmentation model (default: deeplabv3_resnet101, fastest: yolov8)')
+    parser.add_argument('--compile', action='store_true',
+                       help='Use torch.compile() for 20-30%% speedup (requires PyTorch 2.0+)')
     
     args = parser.parse_args()
     
@@ -636,7 +756,8 @@ def main():
         'edge_enhance': True,
         'use_fast_mode': args.fast,
         'use_gpu': not args.no_gpu,
-        'model_name': args.model
+        'model_name': args.model,
+        'use_compile': args.compile
     }
     
     output_dir = Path(args.output_dir)
