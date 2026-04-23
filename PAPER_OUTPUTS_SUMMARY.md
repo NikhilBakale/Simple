@@ -235,8 +235,8 @@ python evaluate_fusion.py \
 \subsection{Qualitative Analysis}
 Figure~\ref{fig:comparison} shows the visual comparison of our proposed 
 fusion method. As can be seen, the fused image successfully preserves 
-both the color information from the RGB image and the thermal details 
-from the IR image.
+the structural details from the RGB luminance image and the thermal details 
+from the IR image in a single-channel (monochrome) fused output.
 
 \begin{figure}[h]
 \centering
@@ -347,3 +347,135 @@ Before submission, make sure you have:
 **You now have everything needed for publication! 🎉📄**
 
 See [EVALUATION_GUIDE.md](EVALUATION_GUIDE.md) for detailed documentation.
+
+---
+
+# Mini Report Content (New Semester: RGB–IR Ensembled Fusion, Real-Time)
+
+## Introduction
+RGB–Infrared (IR) fusion combines complementary sensing modalities to create a single informative image for downstream vision tasks. RGB images provide rich scene context such as texture, edges, and structural cues, while IR images highlight temperature-driven contrast that remains reliable under low illumination, haze, smoke, and background camouflage. For surveillance and defense-oriented perception, these complementary properties motivate fusion pipelines that can operate robustly across day/night conditions.
+
+In this semester, the project focuses on **ensembled fusion strategies** for **RGB–IR image-based object detection** with emphasis on **real-time feasibility**. Unlike prior work where pixel-level, feature-level, and deep fusion were explored independently, this work combines **feature-guided fusion (WHAT to blend)** with **pixel-level edge-preserving fusion (HOW to blend)** to produce a stable **monochrome (grayscale) fused image** suitable for detection.
+
+## Problem Statement
+Single-modality object detection suffers from condition-specific failure modes: RGB-based detection degrades in low light, while IR-based detection may lose background context and fine structural details. A single fixed fusion method also tends to be scene-dependent, producing artifacts (halos/over-smoothing), unstable weights, or loss of target saliency. Therefore, there is a need for a **fast and reliable fusion framework** that:
+
+- Preserves thermally salient targets (humans/vehicles) from IR.
+- Preserves structural detail and edges from RGB.
+- Produces a clean **grayscale fused image** with minimal artifacts.
+- Supports **real-time / near real-time** operation.
+- Improves or at least supports improved object detection performance compared to single-modality baselines.
+
+## Existing System (Previous Semester Work)
+The previous semester explored multiple fusion families separately:
+
+- **Pixel-level fusion:** Direct combination rules (e.g., weighted average, simple filters). Often fast, but can introduce halos, blur, or incorrect mixing without semantic guidance.
+- **Feature-level fusion:** Feature extraction (edges, keypoints, segmentation masks) to guide fusion. Produces more meaningful mixing but can lose fine detail if features are coarse.
+- **Deep fusion:** Deep models learn fusion mappings; can perform well but may be computationally heavier, require larger training data, and may generalize poorly to new environments.
+
+Limitations observed in isolated approaches typically include instability across different scenes, lack of task-driven weighting, and difficulty meeting real-time constraints with consistent quality.
+
+## Objectives
+- Develop a **two-stage feature+pixel fusion pipeline** for RGB–IR.
+- Generate **attention/weight maps** to decide *what* regions should be IR-dominant vs RGB-dominant.
+- Apply **edge-preserving pixel fusion (Guided Filter Fusion)** to decide *how* to blend without halos/artifacts.
+- Produce a **single-channel (monochrome) fused image** suitable for detection.
+- Achieve **real-time or near real-time throughput** via lightweight models, downsampling, and optimized filtering.
+- Evaluate performance using:
+  - Fusion quality metrics (SSIM, MI, entropy, Q^AB/F, etc.).
+  - Runtime metrics (FPS/latency, CPU/GPU utilization).
+  - Optional task-driven evaluation using object detection metrics (mAP/precision/recall) on fused outputs.
+
+## Methodology (Proposed System)
+
+### Overview
+The proposed approach uses a two-stage fusion strategy:
+
+1. **Stage 1 (Feature / “WHAT to blend”)**: derive attention maps from semantic/region cues (segmentation or saliency).
+2. **Stage 2 (Pixel / “HOW to blend”)**: perform edge-preserving guided fusion using the attention maps.
+
+The output is a **grayscale fused image**.
+
+### Step-by-step Pipeline
+1. **Input & Registration**
+   - Take paired RGB and IR frames.
+   - Ensure spatial alignment (same resolution and registered coordinates). Misregistration directly causes ghosting and fusion artifacts.
+
+2. **Convert RGB to Luminance (Monochrome Path)**
+   - Convert RGB to a single luminance image $Y$ (e.g., $Y=0.299R+0.587G+0.114B$).
+   - Use $Y$ (not RGB color channels) for grayscale fusion.
+
+3. **Normalization**
+   - Normalize IR and luminance to a consistent range (e.g., [0, 1]) to avoid weight bias from raw intensity scaling.
+
+4. **Stage 1: Attention Map Generation (Feature Fusion Guidance)**
+   - Compute soft maps $W_{IR}(x,y)$ and $W_{RGB}(x,y)$ indicating informativeness of IR vs RGB.
+   - Practical approach: run **segmentation** (or saliency) on both modalities, then convert confidence/masks into continuous weights.
+   - Enforce stability constraints:
+     - $W_{IR}(x,y) \in [0,1]$, $W_{RGB}(x,y) = 1 - W_{IR}(x,y)$.
+     - Smooth noisy maps while preserving boundaries (edge-aware refinement).
+
+5. **Stage 2: Guided Filter Fusion (Pixel-Level, Edge-Preserving)**
+   - Fuse using the attention weights:
+     $$
+     F(x,y)=W_{IR}(x,y)\cdot IR(x,y)+W_{RGB}(x,y)\cdot Y(x,y)
+     $$
+   - Apply guided filtering (or guided refinement of weights) to avoid halos and keep boundaries sharp.
+
+6. **Post-processing (Optional, Lightweight)**
+   - Contrast normalization for visibility (e.g., mild CLAHE or gamma), keeping it stable frame-to-frame.
+   - Clamp and save as grayscale.
+
+### Why This Is an “Ensembled Fusion Strategy”
+This project is “ensembled” because it combines complementary fusion principles:
+
+- **Feature-guided mixing** (semantic/region importance) + **pixel-domain edge preservation** (artifact control).
+- Optionally, multiple feature cues (segmentation, edges, keypoints) can produce multiple candidate weight maps, which can be combined (weighted average or confidence-based selection) to improve robustness across scenes.
+
+## Proposed Tools and Techniques
+
+### Core Software Stack
+- Python (pipeline and evaluation)
+- OpenCV (preprocessing, filtering, image operations)
+- NumPy (fast array operations)
+
+### Feature/Attention Map Estimation
+- Lightweight segmentation/saliency model for real-time attention maps (CPU/GPU depending on availability)
+- Use lower-resolution inference for speed; upsample attention maps to full resolution
+
+### Pixel Fusion (Real-Time Friendly)
+- Guided filtering / edge-aware smoothing for stable fusion
+- Vectorized blending and minimized per-frame overhead
+
+### Real-Time Optimizations
+- Run segmentation at reduced scale (e.g., 320×320) and upsample weights
+- Batch frames when possible (offline) or use asynchronous inference (real-time)
+- Use GPU acceleration when available (CUDA)
+- Consider export to ONNX for faster inference; optional TensorRT for deployment-grade speed
+
+### Evaluation & Reporting
+- Generate qualitative figures (RGB luminance vs IR vs fused) and quantitative tables (SSIM/MI/entropy/Q^AB/F)
+- Add runtime reporting: per-stage timing (attention estimation, map refinement, fusion, post-process)
+
+## Expected Outcome
+- A stable **grayscale fused image** where:
+  - Warm targets are strongly visible (IR contribution dominant in target regions)
+  - Background and edges remain clear (RGB luminance contribution dominant in structural regions)
+  - Halos and artifacts are reduced using guided filtering
+- Demonstrated improvement over:
+  - RGB-only and IR-only baselines under low-light / adverse conditions
+  - Single-stage pixel-only fusion baseline
+- Real-time feasibility:
+  - A “fast mode” configuration meeting a target FPS on the available hardware
+  - An “accurate mode” configuration for best fusion quality
+
+## Conclusion
+This project develops a practical two-stage RGB–IR fusion framework for object-detection-oriented perception. By combining feature-guided attention estimation (to decide *what* information matters) with guided filter fusion (to decide *how* to blend without artifacts), the method targets robust grayscale fusion across challenging conditions while maintaining real-time feasibility. The final system is evaluated using fusion metrics and runtime measurements, and it can be extended to task-driven detection evaluation to validate end performance improvements.
+
+## References
+- K. He, J. Sun, and X. Tang, “Guided Image Filtering,” in ECCV, 2010.
+- Z. Wang, A. Bovik, H. Sheikh, and E. Simoncelli, “Image Quality Assessment: From Error Visibility to Structural Similarity,” IEEE TIP, 2004. (SSIM)
+- C. E. Shannon, “A Mathematical Theory of Communication,” Bell System Technical Journal, 1948. (Information theory / entropy foundation)
+- C. Xydeas and V. Petrovic, “Objective image fusion performance measure,” Electronics Letters, 2000. (Q^AB/F edge-based fusion metric)
+- S. Hwang, J. Park, N. Kim, Y. Choi, and I. Kweon, “Multispectral Pedestrian Detection: Benchmark Dataset and Baseline,” CVPR, 2015. (RGB–thermal detection benchmark)
+- R. Szeliski, “Computer Vision: Algorithms and Applications,” Springer. (Registration and vision fundamentals)

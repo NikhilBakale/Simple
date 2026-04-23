@@ -1,0 +1,1267 @@
+{
+  "total_images": 252,
+  "total_time_seconds": 169.55337858200073,
+  "average_time_per_image": 0.6728308673888918,
+  "images": [
+    {
+      "filename": "010001",
+      "processing_time_seconds": 0.5754811763763428,
+      "timestamp": "2026-04-23T23:09:14.604444"
+    },
+    {
+      "filename": "010002",
+      "processing_time_seconds": 0.31511831283569336,
+      "timestamp": "2026-04-23T23:09:15.069179"
+    },
+    {
+      "filename": "010003",
+      "processing_time_seconds": 0.2538270950317383,
+      "timestamp": "2026-04-23T23:09:15.473420"
+    },
+    {
+      "filename": "010004",
+      "processing_time_seconds": 0.2678253650665283,
+      "timestamp": "2026-04-23T23:09:15.894673"
+    },
+    {
+      "filename": "010005",
+      "processing_time_seconds": 0.2577784061431885,
+      "timestamp": "2026-04-23T23:09:16.311948"
+    },
+    {
+      "filename": "010006",
+      "processing_time_seconds": 0.2618556022644043,
+      "timestamp": "2026-04-23T23:09:16.731048"
+    },
+    {
+      "filename": "010007",
+      "processing_time_seconds": 0.25910401344299316,
+      "timestamp": "2026-04-23T23:09:17.141387"
+    },
+    {
+      "filename": "010008",
+      "processing_time_seconds": 0.2525339126586914,
+      "timestamp": "2026-04-23T23:09:17.547841"
+    },
+    {
+      "filename": "010009",
+      "processing_time_seconds": 0.26810359954833984,
+      "timestamp": "2026-04-23T23:09:17.951422"
+    },
+    {
+      "filename": "010010",
+      "processing_time_seconds": 0.25559568405151367,
+      "timestamp": "2026-04-23T23:09:18.352690"
+    },
+    {
+      "filename": "010011",
+      "processing_time_seconds": 0.2544240951538086,
+      "timestamp": "2026-04-23T23:09:18.761657"
+    },
+    {
+      "filename": "010012",
+      "processing_time_seconds": 0.2585172653198242,
+      "timestamp": "2026-04-23T23:09:19.188591"
+    },
+    {
+      "filename": "010013",
+      "processing_time_seconds": 0.25592923164367676,
+      "timestamp": "2026-04-23T23:09:19.590535"
+    },
+    {
+      "filename": "010014",
+      "processing_time_seconds": 0.2556452751159668,
+      "timestamp": "2026-04-23T23:09:20.004274"
+    },
+    {
+      "filename": "010015",
+      "processing_time_seconds": 0.438983678817749,
+      "timestamp": "2026-04-23T23:09:20.739997"
+    },
+    {
+      "filename": "010016",
+      "processing_time_seconds": 0.41021227836608887,
+      "timestamp": "2026-04-23T23:09:21.487942"
+    },
+    {
+      "filename": "010017",
+      "processing_time_seconds": 0.40297627449035645,
+      "timestamp": "2026-04-23T23:09:22.196970"
+    },
+    {
+      "filename": "010018",
+      "processing_time_seconds": 0.39459919929504395,
+      "timestamp": "2026-04-23T23:09:22.864044"
+    },
+    {
+      "filename": "010019",
+      "processing_time_seconds": 0.36383986473083496,
+      "timestamp": "2026-04-23T23:09:23.401259"
+    },
+    {
+      "filename": "010020",
+      "processing_time_seconds": 0.26709699630737305,
+      "timestamp": "2026-04-23T23:09:23.817406"
+    },
+    {
+      "filename": "010021",
+      "processing_time_seconds": 0.26264238357543945,
+      "timestamp": "2026-04-23T23:09:24.241889"
+    },
+    {
+      "filename": "010022",
+      "processing_time_seconds": 0.26044273376464844,
+      "timestamp": "2026-04-23T23:09:24.662305"
+    },
+    {
+      "filename": "010023",
+      "processing_time_seconds": 0.30895352363586426,
+      "timestamp": "2026-04-23T23:09:25.289653"
+    },
+    {
+      "filename": "010024",
+      "processing_time_seconds": 0.4322054386138916,
+      "timestamp": "2026-04-23T23:09:26.040364"
+    },
+    {
+      "filename": "010025",
+      "processing_time_seconds": 0.418074369430542,
+      "timestamp": "2026-04-23T23:09:26.762198"
+    },
+    {
+      "filename": "010026",
+      "processing_time_seconds": 0.417461633682251,
+      "timestamp": "2026-04-23T23:09:27.509351"
+    },
+    {
+      "filename": "010027",
+      "processing_time_seconds": 0.38971567153930664,
+      "timestamp": "2026-04-23T23:09:28.207512"
+    },
+    {
+      "filename": "010028",
+      "processing_time_seconds": 0.40866923332214355,
+      "timestamp": "2026-04-23T23:09:28.916081"
+    },
+    {
+      "filename": "010029",
+      "processing_time_seconds": 0.416886568069458,
+      "timestamp": "2026-04-23T23:09:29.638012"
+    },
+    {
+      "filename": "010030",
+      "processing_time_seconds": 0.407351016998291,
+      "timestamp": "2026-04-23T23:09:30.361278"
+    },
+    {
+      "filename": "010031",
+      "processing_time_seconds": 0.4048027992248535,
+      "timestamp": "2026-04-23T23:09:31.076389"
+    },
+    {
+      "filename": "010032",
+      "processing_time_seconds": 0.4063599109649658,
+      "timestamp": "2026-04-23T23:09:31.774605"
+    },
+    {
+      "filename": "010033",
+      "processing_time_seconds": 0.4061737060546875,
+      "timestamp": "2026-04-23T23:09:32.487442"
+    },
+    {
+      "filename": "010034",
+      "processing_time_seconds": 0.4019763469696045,
+      "timestamp": "2026-04-23T23:09:33.202589"
+    },
+    {
+      "filename": "010035",
+      "processing_time_seconds": 0.418529748916626,
+      "timestamp": "2026-04-23T23:09:33.922859"
+    },
+    {
+      "filename": "010036",
+      "processing_time_seconds": 0.40668678283691406,
+      "timestamp": "2026-04-23T23:09:34.656833"
+    },
+    {
+      "filename": "010037",
+      "processing_time_seconds": 0.39925050735473633,
+      "timestamp": "2026-04-23T23:09:35.354511"
+    },
+    {
+      "filename": "010038",
+      "processing_time_seconds": 0.3988072872161865,
+      "timestamp": "2026-04-23T23:09:36.114844"
+    },
+    {
+      "filename": "010039",
+      "processing_time_seconds": 0.3907487392425537,
+      "timestamp": "2026-04-23T23:09:36.800812"
+    },
+    {
+      "filename": "010040",
+      "processing_time_seconds": 0.3972039222717285,
+      "timestamp": "2026-04-23T23:09:37.478323"
+    },
+    {
+      "filename": "010041",
+      "processing_time_seconds": 0.3941457271575928,
+      "timestamp": "2026-04-23T23:09:38.182096"
+    },
+    {
+      "filename": "010042",
+      "processing_time_seconds": 0.38922572135925293,
+      "timestamp": "2026-04-23T23:09:38.871039"
+    },
+    {
+      "filename": "010043",
+      "processing_time_seconds": 0.383894681930542,
+      "timestamp": "2026-04-23T23:09:39.555088"
+    },
+    {
+      "filename": "010044",
+      "processing_time_seconds": 0.37024974822998047,
+      "timestamp": "2026-04-23T23:09:40.228597"
+    },
+    {
+      "filename": "010045",
+      "processing_time_seconds": 0.37809109687805176,
+      "timestamp": "2026-04-23T23:09:40.897967"
+    },
+    {
+      "filename": "010046",
+      "processing_time_seconds": 0.36709094047546387,
+      "timestamp": "2026-04-23T23:09:41.564346"
+    },
+    {
+      "filename": "010047",
+      "processing_time_seconds": 0.38028526306152344,
+      "timestamp": "2026-04-23T23:09:42.230083"
+    },
+    {
+      "filename": "010048",
+      "processing_time_seconds": 0.4059886932373047,
+      "timestamp": "2026-04-23T23:09:42.993261"
+    },
+    {
+      "filename": "010049",
+      "processing_time_seconds": 0.3795297145843506,
+      "timestamp": "2026-04-23T23:09:43.767537"
+    },
+    {
+      "filename": "010050",
+      "processing_time_seconds": 0.38135838508605957,
+      "timestamp": "2026-04-23T23:09:44.435230"
+    },
+    {
+      "filename": "010051",
+      "processing_time_seconds": 0.38042449951171875,
+      "timestamp": "2026-04-23T23:09:45.136981"
+    },
+    {
+      "filename": "010052",
+      "processing_time_seconds": 0.3685641288757324,
+      "timestamp": "2026-04-23T23:09:45.798447"
+    },
+    {
+      "filename": "010053",
+      "processing_time_seconds": 0.3665330410003662,
+      "timestamp": "2026-04-23T23:09:46.467735"
+    },
+    {
+      "filename": "010054",
+      "processing_time_seconds": 0.376497745513916,
+      "timestamp": "2026-04-23T23:09:47.150789"
+    },
+    {
+      "filename": "010055",
+      "processing_time_seconds": 0.38274455070495605,
+      "timestamp": "2026-04-23T23:09:47.824272"
+    },
+    {
+      "filename": "010056",
+      "processing_time_seconds": 0.38368654251098633,
+      "timestamp": "2026-04-23T23:09:48.503210"
+    },
+    {
+      "filename": "010057",
+      "processing_time_seconds": 0.38151979446411133,
+      "timestamp": "2026-04-23T23:09:49.190742"
+    },
+    {
+      "filename": "010058",
+      "processing_time_seconds": 0.36627984046936035,
+      "timestamp": "2026-04-23T23:09:49.856205"
+    },
+    {
+      "filename": "010059",
+      "processing_time_seconds": 0.36248779296875,
+      "timestamp": "2026-04-23T23:09:50.521186"
+    },
+    {
+      "filename": "010060",
+      "processing_time_seconds": 0.36867642402648926,
+      "timestamp": "2026-04-23T23:09:51.173296"
+    },
+    {
+      "filename": "010061",
+      "processing_time_seconds": 0.40211915969848633,
+      "timestamp": "2026-04-23T23:09:51.905602"
+    },
+    {
+      "filename": "010062",
+      "processing_time_seconds": 0.4000279903411865,
+      "timestamp": "2026-04-23T23:09:52.645779"
+    },
+    {
+      "filename": "010063",
+      "processing_time_seconds": 0.37786316871643066,
+      "timestamp": "2026-04-23T23:09:53.310593"
+    },
+    {
+      "filename": "010064",
+      "processing_time_seconds": 0.38716602325439453,
+      "timestamp": "2026-04-23T23:09:54.009039"
+    },
+    {
+      "filename": "010065",
+      "processing_time_seconds": 0.3733243942260742,
+      "timestamp": "2026-04-23T23:09:54.654269"
+    },
+    {
+      "filename": "010066",
+      "processing_time_seconds": 0.40682005882263184,
+      "timestamp": "2026-04-23T23:09:55.350627"
+    },
+    {
+      "filename": "010067",
+      "processing_time_seconds": 0.42534899711608887,
+      "timestamp": "2026-04-23T23:09:56.069279"
+    },
+    {
+      "filename": "010068",
+      "processing_time_seconds": 0.37944483757019043,
+      "timestamp": "2026-04-23T23:09:56.722002"
+    },
+    {
+      "filename": "010069",
+      "processing_time_seconds": 0.3735973834991455,
+      "timestamp": "2026-04-23T23:09:57.359673"
+    },
+    {
+      "filename": "010070",
+      "processing_time_seconds": 0.3944971561431885,
+      "timestamp": "2026-04-23T23:09:58.105059"
+    },
+    {
+      "filename": "010071",
+      "processing_time_seconds": 0.3799605369567871,
+      "timestamp": "2026-04-23T23:09:58.784978"
+    },
+    {
+      "filename": "010072",
+      "processing_time_seconds": 0.3980555534362793,
+      "timestamp": "2026-04-23T23:09:59.472669"
+    },
+    {
+      "filename": "010073",
+      "processing_time_seconds": 0.41488194465637207,
+      "timestamp": "2026-04-23T23:10:00.234161"
+    },
+    {
+      "filename": "010074",
+      "processing_time_seconds": 0.4088563919067383,
+      "timestamp": "2026-04-23T23:10:00.964094"
+    },
+    {
+      "filename": "010075",
+      "processing_time_seconds": 0.38863635063171387,
+      "timestamp": "2026-04-23T23:10:01.657022"
+    },
+    {
+      "filename": "010076",
+      "processing_time_seconds": 0.41999030113220215,
+      "timestamp": "2026-04-23T23:10:02.385870"
+    },
+    {
+      "filename": "010077",
+      "processing_time_seconds": 0.41416215896606445,
+      "timestamp": "2026-04-23T23:10:03.112519"
+    },
+    {
+      "filename": "010078",
+      "processing_time_seconds": 0.3838191032409668,
+      "timestamp": "2026-04-23T23:10:03.785139"
+    },
+    {
+      "filename": "010079",
+      "processing_time_seconds": 0.3861582279205322,
+      "timestamp": "2026-04-23T23:10:04.482019"
+    },
+    {
+      "filename": "010080",
+      "processing_time_seconds": 0.4110140800476074,
+      "timestamp": "2026-04-23T23:10:05.208611"
+    },
+    {
+      "filename": "010081",
+      "processing_time_seconds": 0.38930249214172363,
+      "timestamp": "2026-04-23T23:10:05.895338"
+    },
+    {
+      "filename": "010082",
+      "processing_time_seconds": 0.3619570732116699,
+      "timestamp": "2026-04-23T23:10:06.548914"
+    },
+    {
+      "filename": "010083",
+      "processing_time_seconds": 0.3722198009490967,
+      "timestamp": "2026-04-23T23:10:07.233361"
+    },
+    {
+      "filename": "010084",
+      "processing_time_seconds": 0.3715784549713135,
+      "timestamp": "2026-04-23T23:10:07.898103"
+    },
+    {
+      "filename": "010085",
+      "processing_time_seconds": 0.39914393424987793,
+      "timestamp": "2026-04-23T23:10:08.616782"
+    },
+    {
+      "filename": "010086",
+      "processing_time_seconds": 0.3798069953918457,
+      "timestamp": "2026-04-23T23:10:09.296760"
+    },
+    {
+      "filename": "010087",
+      "processing_time_seconds": 0.40454792976379395,
+      "timestamp": "2026-04-23T23:10:09.998615"
+    },
+    {
+      "filename": "010088",
+      "processing_time_seconds": 0.3902130126953125,
+      "timestamp": "2026-04-23T23:10:10.686205"
+    },
+    {
+      "filename": "010089",
+      "processing_time_seconds": 0.378032922744751,
+      "timestamp": "2026-04-23T23:10:11.356551"
+    },
+    {
+      "filename": "010090",
+      "processing_time_seconds": 0.37613558769226074,
+      "timestamp": "2026-04-23T23:10:12.033382"
+    },
+    {
+      "filename": "010091",
+      "processing_time_seconds": 0.3926064968109131,
+      "timestamp": "2026-04-23T23:10:12.753569"
+    },
+    {
+      "filename": "010092",
+      "processing_time_seconds": 0.36496520042419434,
+      "timestamp": "2026-04-23T23:10:13.404290"
+    },
+    {
+      "filename": "010093",
+      "processing_time_seconds": 0.40378832817077637,
+      "timestamp": "2026-04-23T23:10:14.102881"
+    },
+    {
+      "filename": "010094",
+      "processing_time_seconds": 0.3771512508392334,
+      "timestamp": "2026-04-23T23:10:14.761015"
+    },
+    {
+      "filename": "010095",
+      "processing_time_seconds": 0.3744511604309082,
+      "timestamp": "2026-04-23T23:10:15.431739"
+    },
+    {
+      "filename": "010096",
+      "processing_time_seconds": 0.37202906608581543,
+      "timestamp": "2026-04-23T23:10:16.124639"
+    },
+    {
+      "filename": "010097",
+      "processing_time_seconds": 0.3650836944580078,
+      "timestamp": "2026-04-23T23:10:16.772633"
+    },
+    {
+      "filename": "010098",
+      "processing_time_seconds": 0.3665182590484619,
+      "timestamp": "2026-04-23T23:10:17.446451"
+    },
+    {
+      "filename": "010099",
+      "processing_time_seconds": 0.3733174800872803,
+      "timestamp": "2026-04-23T23:10:18.105511"
+    },
+    {
+      "filename": "010100",
+      "processing_time_seconds": 0.37763452529907227,
+      "timestamp": "2026-04-23T23:10:18.787833"
+    },
+    {
+      "filename": "010101",
+      "processing_time_seconds": 0.3711357116699219,
+      "timestamp": "2026-04-23T23:10:19.453051"
+    },
+    {
+      "filename": "010102",
+      "processing_time_seconds": 0.3801085948944092,
+      "timestamp": "2026-04-23T23:10:20.135947"
+    },
+    {
+      "filename": "010103",
+      "processing_time_seconds": 0.4071648120880127,
+      "timestamp": "2026-04-23T23:10:20.831789"
+    },
+    {
+      "filename": "010104",
+      "processing_time_seconds": 0.3627045154571533,
+      "timestamp": "2026-04-23T23:10:21.467620"
+    },
+    {
+      "filename": "010105",
+      "processing_time_seconds": 0.3622901439666748,
+      "timestamp": "2026-04-23T23:10:22.131954"
+    },
+    {
+      "filename": "010106",
+      "processing_time_seconds": 0.3619520664215088,
+      "timestamp": "2026-04-23T23:10:22.787866"
+    },
+    {
+      "filename": "010107",
+      "processing_time_seconds": 0.3711705207824707,
+      "timestamp": "2026-04-23T23:10:23.469123"
+    },
+    {
+      "filename": "010108",
+      "processing_time_seconds": 0.3836510181427002,
+      "timestamp": "2026-04-23T23:10:24.139202"
+    },
+    {
+      "filename": "010109",
+      "processing_time_seconds": 0.39490413665771484,
+      "timestamp": "2026-04-23T23:10:24.857392"
+    },
+    {
+      "filename": "010110",
+      "processing_time_seconds": 0.38160157203674316,
+      "timestamp": "2026-04-23T23:10:25.559095"
+    },
+    {
+      "filename": "010111",
+      "processing_time_seconds": 0.3821563720703125,
+      "timestamp": "2026-04-23T23:10:26.239615"
+    },
+    {
+      "filename": "010112",
+      "processing_time_seconds": 0.38257431983947754,
+      "timestamp": "2026-04-23T23:10:26.905499"
+    },
+    {
+      "filename": "010113",
+      "processing_time_seconds": 0.40175771713256836,
+      "timestamp": "2026-04-23T23:10:27.606602"
+    },
+    {
+      "filename": "010114",
+      "processing_time_seconds": 0.38505077362060547,
+      "timestamp": "2026-04-23T23:10:28.301287"
+    },
+    {
+      "filename": "010115",
+      "processing_time_seconds": 0.42803525924682617,
+      "timestamp": "2026-04-23T23:10:29.085761"
+    },
+    {
+      "filename": "010116",
+      "processing_time_seconds": 0.4401266574859619,
+      "timestamp": "2026-04-23T23:10:29.838085"
+    },
+    {
+      "filename": "010117",
+      "processing_time_seconds": 0.379183292388916,
+      "timestamp": "2026-04-23T23:10:30.530352"
+    },
+    {
+      "filename": "010118",
+      "processing_time_seconds": 0.3636190891265869,
+      "timestamp": "2026-04-23T23:10:31.186014"
+    },
+    {
+      "filename": "010119",
+      "processing_time_seconds": 0.440349817276001,
+      "timestamp": "2026-04-23T23:10:31.947090"
+    },
+    {
+      "filename": "010120",
+      "processing_time_seconds": 0.38918232917785645,
+      "timestamp": "2026-04-23T23:10:32.630503"
+    },
+    {
+      "filename": "010121",
+      "processing_time_seconds": 0.39014768600463867,
+      "timestamp": "2026-04-23T23:10:33.332839"
+    },
+    {
+      "filename": "010122",
+      "processing_time_seconds": 0.3800172805786133,
+      "timestamp": "2026-04-23T23:10:34.040786"
+    },
+    {
+      "filename": "010123",
+      "processing_time_seconds": 0.37678956985473633,
+      "timestamp": "2026-04-23T23:10:34.717238"
+    },
+    {
+      "filename": "010124",
+      "processing_time_seconds": 0.3928945064544678,
+      "timestamp": "2026-04-23T23:10:35.411255"
+    },
+    {
+      "filename": "010125",
+      "processing_time_seconds": 0.39463257789611816,
+      "timestamp": "2026-04-23T23:10:36.118021"
+    },
+    {
+      "filename": "010126",
+      "processing_time_seconds": 0.4059734344482422,
+      "timestamp": "2026-04-23T23:10:36.832425"
+    },
+    {
+      "filename": "010127",
+      "processing_time_seconds": 0.38942909240722656,
+      "timestamp": "2026-04-23T23:10:37.513434"
+    },
+    {
+      "filename": "010128",
+      "processing_time_seconds": 0.3913583755493164,
+      "timestamp": "2026-04-23T23:10:38.196138"
+    },
+    {
+      "filename": "010129",
+      "processing_time_seconds": 0.4046950340270996,
+      "timestamp": "2026-04-23T23:10:38.896771"
+    },
+    {
+      "filename": "010130",
+      "processing_time_seconds": 0.3804435729980469,
+      "timestamp": "2026-04-23T23:10:39.580531"
+    },
+    {
+      "filename": "010131",
+      "processing_time_seconds": 0.4093441963195801,
+      "timestamp": "2026-04-23T23:10:40.282957"
+    },
+    {
+      "filename": "010132",
+      "processing_time_seconds": 0.4114186763763428,
+      "timestamp": "2026-04-23T23:10:41.009936"
+    },
+    {
+      "filename": "010133",
+      "processing_time_seconds": 0.4399263858795166,
+      "timestamp": "2026-04-23T23:10:41.757952"
+    },
+    {
+      "filename": "010134",
+      "processing_time_seconds": 0.5302455425262451,
+      "timestamp": "2026-04-23T23:10:42.597271"
+    },
+    {
+      "filename": "010135",
+      "processing_time_seconds": 0.4729804992675781,
+      "timestamp": "2026-04-23T23:10:43.410742"
+    },
+    {
+      "filename": "010136",
+      "processing_time_seconds": 0.4067845344543457,
+      "timestamp": "2026-04-23T23:10:44.128481"
+    },
+    {
+      "filename": "010137",
+      "processing_time_seconds": 0.460857629776001,
+      "timestamp": "2026-04-23T23:10:44.888943"
+    },
+    {
+      "filename": "010138",
+      "processing_time_seconds": 0.4916365146636963,
+      "timestamp": "2026-04-23T23:10:45.695794"
+    },
+    {
+      "filename": "010139",
+      "processing_time_seconds": 0.4402639865875244,
+      "timestamp": "2026-04-23T23:10:46.433489"
+    },
+    {
+      "filename": "010140",
+      "processing_time_seconds": 0.41100502014160156,
+      "timestamp": "2026-04-23T23:10:47.157995"
+    },
+    {
+      "filename": "010141",
+      "processing_time_seconds": 0.4572107791900635,
+      "timestamp": "2026-04-23T23:10:47.906502"
+    },
+    {
+      "filename": "010142",
+      "processing_time_seconds": 0.443570613861084,
+      "timestamp": "2026-04-23T23:10:48.688996"
+    },
+    {
+      "filename": "010143",
+      "processing_time_seconds": 0.4254622459411621,
+      "timestamp": "2026-04-23T23:10:49.423837"
+    },
+    {
+      "filename": "010144",
+      "processing_time_seconds": 0.4536149501800537,
+      "timestamp": "2026-04-23T23:10:50.226550"
+    },
+    {
+      "filename": "010145",
+      "processing_time_seconds": 0.37175464630126953,
+      "timestamp": "2026-04-23T23:10:50.888012"
+    },
+    {
+      "filename": "010146",
+      "processing_time_seconds": 0.3824307918548584,
+      "timestamp": "2026-04-23T23:10:51.538791"
+    },
+    {
+      "filename": "010147",
+      "processing_time_seconds": 0.4009058475494385,
+      "timestamp": "2026-04-23T23:10:52.219480"
+    },
+    {
+      "filename": "010148",
+      "processing_time_seconds": 0.3800172805786133,
+      "timestamp": "2026-04-23T23:10:52.897905"
+    },
+    {
+      "filename": "010149",
+      "processing_time_seconds": 0.3834836483001709,
+      "timestamp": "2026-04-23T23:10:53.583753"
+    },
+    {
+      "filename": "010150",
+      "processing_time_seconds": 0.3847017288208008,
+      "timestamp": "2026-04-23T23:10:54.258629"
+    },
+    {
+      "filename": "010151",
+      "processing_time_seconds": 0.39618515968322754,
+      "timestamp": "2026-04-23T23:10:54.987741"
+    },
+    {
+      "filename": "010152",
+      "processing_time_seconds": 0.3905482292175293,
+      "timestamp": "2026-04-23T23:10:55.679562"
+    },
+    {
+      "filename": "010153",
+      "processing_time_seconds": 0.41962575912475586,
+      "timestamp": "2026-04-23T23:10:56.414538"
+    },
+    {
+      "filename": "010154",
+      "processing_time_seconds": 0.37349605560302734,
+      "timestamp": "2026-04-23T23:10:57.079759"
+    },
+    {
+      "filename": "010155",
+      "processing_time_seconds": 0.3720076084136963,
+      "timestamp": "2026-04-23T23:10:57.751076"
+    },
+    {
+      "filename": "010156",
+      "processing_time_seconds": 0.36719417572021484,
+      "timestamp": "2026-04-23T23:10:58.414404"
+    },
+    {
+      "filename": "010157",
+      "processing_time_seconds": 0.37041759490966797,
+      "timestamp": "2026-04-23T23:10:59.087715"
+    },
+    {
+      "filename": "010158",
+      "processing_time_seconds": 0.36345815658569336,
+      "timestamp": "2026-04-23T23:10:59.732685"
+    },
+    {
+      "filename": "010159",
+      "processing_time_seconds": 0.39046525955200195,
+      "timestamp": "2026-04-23T23:11:00.435325"
+    },
+    {
+      "filename": "010160",
+      "processing_time_seconds": 0.3851499557495117,
+      "timestamp": "2026-04-23T23:11:01.122797"
+    },
+    {
+      "filename": "010161",
+      "processing_time_seconds": 0.37184596061706543,
+      "timestamp": "2026-04-23T23:11:01.789015"
+    },
+    {
+      "filename": "010162",
+      "processing_time_seconds": 0.3565971851348877,
+      "timestamp": "2026-04-23T23:11:02.442253"
+    },
+    {
+      "filename": "010163",
+      "processing_time_seconds": 0.3580174446105957,
+      "timestamp": "2026-04-23T23:11:03.111944"
+    },
+    {
+      "filename": "010164",
+      "processing_time_seconds": 0.37063097953796387,
+      "timestamp": "2026-04-23T23:11:03.797186"
+    },
+    {
+      "filename": "010165",
+      "processing_time_seconds": 0.3956115245819092,
+      "timestamp": "2026-04-23T23:11:04.499226"
+    },
+    {
+      "filename": "010166",
+      "processing_time_seconds": 0.3876469135284424,
+      "timestamp": "2026-04-23T23:11:05.202875"
+    },
+    {
+      "filename": "010167",
+      "processing_time_seconds": 0.3884906768798828,
+      "timestamp": "2026-04-23T23:11:05.884515"
+    },
+    {
+      "filename": "010168",
+      "processing_time_seconds": 0.3802154064178467,
+      "timestamp": "2026-04-23T23:11:06.560425"
+    },
+    {
+      "filename": "010169",
+      "processing_time_seconds": 0.3868827819824219,
+      "timestamp": "2026-04-23T23:11:07.250926"
+    },
+    {
+      "filename": "010170",
+      "processing_time_seconds": 0.38399529457092285,
+      "timestamp": "2026-04-23T23:11:07.926708"
+    },
+    {
+      "filename": "010171",
+      "processing_time_seconds": 0.3579888343811035,
+      "timestamp": "2026-04-23T23:11:08.554883"
+    },
+    {
+      "filename": "010172",
+      "processing_time_seconds": 0.37954092025756836,
+      "timestamp": "2026-04-23T23:11:09.236407"
+    },
+    {
+      "filename": "010173",
+      "processing_time_seconds": 0.38639307022094727,
+      "timestamp": "2026-04-23T23:11:09.910580"
+    },
+    {
+      "filename": "010174",
+      "processing_time_seconds": 0.3698277473449707,
+      "timestamp": "2026-04-23T23:11:10.586284"
+    },
+    {
+      "filename": "010175",
+      "processing_time_seconds": 0.39629292488098145,
+      "timestamp": "2026-04-23T23:11:11.264151"
+    },
+    {
+      "filename": "010176",
+      "processing_time_seconds": 0.37043190002441406,
+      "timestamp": "2026-04-23T23:11:11.957931"
+    },
+    {
+      "filename": "010177",
+      "processing_time_seconds": 0.36493849754333496,
+      "timestamp": "2026-04-23T23:11:12.619739"
+    },
+    {
+      "filename": "010178",
+      "processing_time_seconds": 0.37821125984191895,
+      "timestamp": "2026-04-23T23:11:13.300634"
+    },
+    {
+      "filename": "010179",
+      "processing_time_seconds": 0.366513729095459,
+      "timestamp": "2026-04-23T23:11:13.981116"
+    },
+    {
+      "filename": "010180",
+      "processing_time_seconds": 0.38126611709594727,
+      "timestamp": "2026-04-23T23:11:14.662426"
+    },
+    {
+      "filename": "010181",
+      "processing_time_seconds": 0.37946295738220215,
+      "timestamp": "2026-04-23T23:11:15.337420"
+    },
+    {
+      "filename": "010182",
+      "processing_time_seconds": 0.36591553688049316,
+      "timestamp": "2026-04-23T23:11:15.986807"
+    },
+    {
+      "filename": "010183",
+      "processing_time_seconds": 0.3928234577178955,
+      "timestamp": "2026-04-23T23:11:16.668486"
+    },
+    {
+      "filename": "010184",
+      "processing_time_seconds": 0.3658113479614258,
+      "timestamp": "2026-04-23T23:11:17.345774"
+    },
+    {
+      "filename": "010185",
+      "processing_time_seconds": 0.3579416275024414,
+      "timestamp": "2026-04-23T23:11:18.001865"
+    },
+    {
+      "filename": "010186",
+      "processing_time_seconds": 0.38699960708618164,
+      "timestamp": "2026-04-23T23:11:18.694214"
+    },
+    {
+      "filename": "010187",
+      "processing_time_seconds": 0.37560296058654785,
+      "timestamp": "2026-04-23T23:11:19.364920"
+    },
+    {
+      "filename": "010188",
+      "processing_time_seconds": 0.39526963233947754,
+      "timestamp": "2026-04-23T23:11:20.035345"
+    },
+    {
+      "filename": "010189",
+      "processing_time_seconds": 0.37499499320983887,
+      "timestamp": "2026-04-23T23:11:20.703520"
+    },
+    {
+      "filename": "010190",
+      "processing_time_seconds": 0.3863804340362549,
+      "timestamp": "2026-04-23T23:11:21.360059"
+    },
+    {
+      "filename": "010191",
+      "processing_time_seconds": 0.28398561477661133,
+      "timestamp": "2026-04-23T23:11:21.803567"
+    },
+    {
+      "filename": "010192",
+      "processing_time_seconds": 0.2652089595794678,
+      "timestamp": "2026-04-23T23:11:22.219728"
+    },
+    {
+      "filename": "010193",
+      "processing_time_seconds": 0.25091052055358887,
+      "timestamp": "2026-04-23T23:11:22.624192"
+    },
+    {
+      "filename": "010194",
+      "processing_time_seconds": 0.24771356582641602,
+      "timestamp": "2026-04-23T23:11:23.020773"
+    },
+    {
+      "filename": "010195",
+      "processing_time_seconds": 0.24625635147094727,
+      "timestamp": "2026-04-23T23:11:23.419325"
+    },
+    {
+      "filename": "010196",
+      "processing_time_seconds": 0.24367475509643555,
+      "timestamp": "2026-04-23T23:11:23.819157"
+    },
+    {
+      "filename": "010197",
+      "processing_time_seconds": 0.25462841987609863,
+      "timestamp": "2026-04-23T23:11:24.232262"
+    },
+    {
+      "filename": "010198",
+      "processing_time_seconds": 0.26288795471191406,
+      "timestamp": "2026-04-23T23:11:24.730073"
+    },
+    {
+      "filename": "010199",
+      "processing_time_seconds": 0.4464743137359619,
+      "timestamp": "2026-04-23T23:11:25.478475"
+    },
+    {
+      "filename": "010200",
+      "processing_time_seconds": 0.3916616439819336,
+      "timestamp": "2026-04-23T23:11:26.144995"
+    },
+    {
+      "filename": "010201",
+      "processing_time_seconds": 0.41991257667541504,
+      "timestamp": "2026-04-23T23:11:26.897133"
+    },
+    {
+      "filename": "010202",
+      "processing_time_seconds": 0.40991902351379395,
+      "timestamp": "2026-04-23T23:11:27.613936"
+    },
+    {
+      "filename": "010203",
+      "processing_time_seconds": 0.3778979778289795,
+      "timestamp": "2026-04-23T23:11:28.247160"
+    },
+    {
+      "filename": "010204",
+      "processing_time_seconds": 0.41036248207092285,
+      "timestamp": "2026-04-23T23:11:28.954862"
+    },
+    {
+      "filename": "010205",
+      "processing_time_seconds": 0.4669613838195801,
+      "timestamp": "2026-04-23T23:11:29.735628"
+    },
+    {
+      "filename": "010206",
+      "processing_time_seconds": 0.5514531135559082,
+      "timestamp": "2026-04-23T23:11:30.647507"
+    },
+    {
+      "filename": "010207",
+      "processing_time_seconds": 0.475879430770874,
+      "timestamp": "2026-04-23T23:11:31.470081"
+    },
+    {
+      "filename": "010208",
+      "processing_time_seconds": 0.4673326015472412,
+      "timestamp": "2026-04-23T23:11:32.250103"
+    },
+    {
+      "filename": "010209",
+      "processing_time_seconds": 0.4731931686401367,
+      "timestamp": "2026-04-23T23:11:33.031895"
+    },
+    {
+      "filename": "010210",
+      "processing_time_seconds": 0.42435288429260254,
+      "timestamp": "2026-04-23T23:11:33.800571"
+    },
+    {
+      "filename": "010211",
+      "processing_time_seconds": 0.4257793426513672,
+      "timestamp": "2026-04-23T23:11:34.531110"
+    },
+    {
+      "filename": "010212",
+      "processing_time_seconds": 0.3882150650024414,
+      "timestamp": "2026-04-23T23:11:35.200239"
+    },
+    {
+      "filename": "010213",
+      "processing_time_seconds": 0.49971914291381836,
+      "timestamp": "2026-04-23T23:11:36.030784"
+    },
+    {
+      "filename": "010214",
+      "processing_time_seconds": 0.45072102546691895,
+      "timestamp": "2026-04-23T23:11:36.747938"
+    },
+    {
+      "filename": "010215",
+      "processing_time_seconds": 0.4632391929626465,
+      "timestamp": "2026-04-23T23:11:37.499638"
+    },
+    {
+      "filename": "010216",
+      "processing_time_seconds": 0.43165063858032227,
+      "timestamp": "2026-04-23T23:11:38.219817"
+    },
+    {
+      "filename": "010217",
+      "processing_time_seconds": 0.4359781742095947,
+      "timestamp": "2026-04-23T23:11:38.985128"
+    },
+    {
+      "filename": "010218",
+      "processing_time_seconds": 0.47493696212768555,
+      "timestamp": "2026-04-23T23:11:39.772090"
+    },
+    {
+      "filename": "010219",
+      "processing_time_seconds": 0.4475100040435791,
+      "timestamp": "2026-04-23T23:11:40.524798"
+    },
+    {
+      "filename": "010220",
+      "processing_time_seconds": 0.4293029308319092,
+      "timestamp": "2026-04-23T23:11:41.248756"
+    },
+    {
+      "filename": "010221",
+      "processing_time_seconds": 0.4421122074127197,
+      "timestamp": "2026-04-23T23:11:42.037400"
+    },
+    {
+      "filename": "010222",
+      "processing_time_seconds": 0.3876359462738037,
+      "timestamp": "2026-04-23T23:11:42.692931"
+    },
+    {
+      "filename": "010223",
+      "processing_time_seconds": 0.4098517894744873,
+      "timestamp": "2026-04-23T23:11:43.397877"
+    },
+    {
+      "filename": "010224",
+      "processing_time_seconds": 0.3609602451324463,
+      "timestamp": "2026-04-23T23:11:44.061938"
+    },
+    {
+      "filename": "010225",
+      "processing_time_seconds": 0.3788177967071533,
+      "timestamp": "2026-04-23T23:11:44.725986"
+    },
+    {
+      "filename": "010226",
+      "processing_time_seconds": 0.36192893981933594,
+      "timestamp": "2026-04-23T23:11:45.374615"
+    },
+    {
+      "filename": "010227",
+      "processing_time_seconds": 0.39283013343811035,
+      "timestamp": "2026-04-23T23:11:46.025859"
+    },
+    {
+      "filename": "010228",
+      "processing_time_seconds": 0.3815743923187256,
+      "timestamp": "2026-04-23T23:11:46.697184"
+    },
+    {
+      "filename": "010229",
+      "processing_time_seconds": 0.3766062259674072,
+      "timestamp": "2026-04-23T23:11:47.364838"
+    },
+    {
+      "filename": "010230",
+      "processing_time_seconds": 0.3752322196960449,
+      "timestamp": "2026-04-23T23:11:47.988735"
+    },
+    {
+      "filename": "010231",
+      "processing_time_seconds": 0.38106417655944824,
+      "timestamp": "2026-04-23T23:11:48.682344"
+    },
+    {
+      "filename": "010232",
+      "processing_time_seconds": 0.40192413330078125,
+      "timestamp": "2026-04-23T23:11:49.390677"
+    },
+    {
+      "filename": "010233",
+      "processing_time_seconds": 0.4065709114074707,
+      "timestamp": "2026-04-23T23:11:50.069100"
+    },
+    {
+      "filename": "010234",
+      "processing_time_seconds": 0.39861416816711426,
+      "timestamp": "2026-04-23T23:11:50.765163"
+    },
+    {
+      "filename": "010235",
+      "processing_time_seconds": 0.40459609031677246,
+      "timestamp": "2026-04-23T23:11:51.494574"
+    },
+    {
+      "filename": "010236",
+      "processing_time_seconds": 0.4207265377044678,
+      "timestamp": "2026-04-23T23:11:52.239869"
+    },
+    {
+      "filename": "010237",
+      "processing_time_seconds": 0.4095330238342285,
+      "timestamp": "2026-04-23T23:11:52.970443"
+    },
+    {
+      "filename": "010238",
+      "processing_time_seconds": 0.39356446266174316,
+      "timestamp": "2026-04-23T23:11:53.665944"
+    },
+    {
+      "filename": "010239",
+      "processing_time_seconds": 0.3765437602996826,
+      "timestamp": "2026-04-23T23:11:54.361546"
+    },
+    {
+      "filename": "010240",
+      "processing_time_seconds": 0.40679168701171875,
+      "timestamp": "2026-04-23T23:11:55.112322"
+    },
+    {
+      "filename": "010241",
+      "processing_time_seconds": 0.39905261993408203,
+      "timestamp": "2026-04-23T23:11:55.824333"
+    },
+    {
+      "filename": "010242",
+      "processing_time_seconds": 0.376514196395874,
+      "timestamp": "2026-04-23T23:11:56.520789"
+    },
+    {
+      "filename": "010243",
+      "processing_time_seconds": 0.3805367946624756,
+      "timestamp": "2026-04-23T23:11:57.206864"
+    },
+    {
+      "filename": "010244",
+      "processing_time_seconds": 0.37743353843688965,
+      "timestamp": "2026-04-23T23:11:57.883674"
+    },
+    {
+      "filename": "010245",
+      "processing_time_seconds": 0.37945985794067383,
+      "timestamp": "2026-04-23T23:11:58.570294"
+    },
+    {
+      "filename": "010246",
+      "processing_time_seconds": 0.4133169651031494,
+      "timestamp": "2026-04-23T23:11:59.292538"
+    },
+    {
+      "filename": "010247",
+      "processing_time_seconds": 0.3814210891723633,
+      "timestamp": "2026-04-23T23:11:59.950169"
+    },
+    {
+      "filename": "010248",
+      "processing_time_seconds": 0.41005492210388184,
+      "timestamp": "2026-04-23T23:12:00.664002"
+    },
+    {
+      "filename": "010249",
+      "processing_time_seconds": 0.3836336135864258,
+      "timestamp": "2026-04-23T23:12:01.346845"
+    },
+    {
+      "filename": "010250",
+      "processing_time_seconds": 0.3791658878326416,
+      "timestamp": "2026-04-23T23:12:02.023336"
+    },
+    {
+      "filename": "010251",
+      "processing_time_seconds": 0.38381314277648926,
+      "timestamp": "2026-04-23T23:12:02.704492"
+    },
+    {
+      "filename": "010252",
+      "processing_time_seconds": 0.38721537590026855,
+      "timestamp": "2026-04-23T23:12:03.411642"
+    }
+  ]
+}

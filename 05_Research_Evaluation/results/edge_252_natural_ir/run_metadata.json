@@ -1,0 +1,12 @@
+{
+  "total_evaluated": 265,
+  "total_skipped": 0,
+  "techniques": [
+    "edge",
+    "segment",
+    "sift",
+    "deep"
+  ],
+  "object_detection_enabled": true,
+  "save_grayscale_fused": true
+}

@@ -1,0 +1,20 @@
+\begin{table}[h]
+\centering
+\caption{Research Evaluation with IR Histogram Fidelity Metrics}
+\label{tab:research_eval_hist}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{|l|l|c|c|c|c|c|c|c|}
+\hline
+Method & Pair & SSIM$_{IR}$ & MI$_{Total}$ & Q$^{AB/F}$ & HistCorr & BhatDist & HistScore & PaperScore \\ 
+\hline
+deep & rgb3_fused & 0.9992 & 13.7170 & 0.9957 & 0.9954 & 0.0216 & 0.9891 & 0.9948 \\
+deep & rgb1_fused_deep & 0.9988 & 14.1063 & 0.9664 & 0.9928 & 0.0289 & 0.9865 & 0.9895 \\
+deep & ir2 & 0.9577 & 5.8443 & 0.7152 & 0.8920 & 0.1274 & 0.8956 & 0.9079 \\
+deep & rgb2 & 0.5561 & 1.7185 & 0.6383 & 0.2174 & 0.3608 & 0.6036 & 0.6088 \\
+deep & rgb5 & 0.5353 & 1.7815 & 0.5190 & 0.1072 & 0.4567 & 0.5143 & 0.5534 \\
+\hline
+\textbf{avg} & -- & 0.8094 & 7.4335 & 0.7669 & 0.6410 & 0.1991 & 0.7978 & 0.8109 \\
+\hline
+\end{tabular}%
+}
+\end{table}

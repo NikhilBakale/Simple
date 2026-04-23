@@ -1,0 +1,14 @@
+technique,pair_key,fused_name,objects_rgb,objects_ir,objects_fused,objects_gain_vs_rgb,objects_gain_vs_ir
+deep,rgb3_fused,rgb3_fused.png,0,0,0,0,0
+deep,rgb1_fused_deep,rgb1_fused_deep.png,4,5,4,0,-1
+deep,ir2,ir2_fused.png,3,3,2,-1,-1
+deep,rgb2,rgb2_fused.png,0,0,0,0,0
+deep,rgb5,rgb5_fused.png,0,0,0,0,0
+edge,rgb1_fused,rgb1_fused.png,3,4,3,0,-1
+edge,rgb2,rgb2_fused.png,0,0,0,0,0
+edge,rgb3_fused,rgb3_fused.png,0,0,1,1,1
+segment,rgb1_fused_SIFT,rgb1_fused_SIFT.png,7,7,7,0,0
+segment,rgb2,rgb2_fused.png,0,0,1,1,1
+sift,rgb1_fused_SFITC,rgb1_fused_SFITC.png,2,2,2,0,0
+sift,rgb3_fused,rgb3_fused.png,0,0,0,0,0
+sift,rgb2,rgb2_fused.png,0,0,0,0,0

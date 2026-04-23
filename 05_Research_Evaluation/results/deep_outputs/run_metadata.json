@@ -1,0 +1,16 @@
+{
+  "total_fused_found": 5,
+  "total_evaluated": 5,
+  "total_skipped": 0,
+  "fused_dir": "G:\\DRDO project\\project\\Feature_Fusion\\04_Deep_Feature_Fusion\\outputs",
+  "rgb_dirs": [
+    "G:\\DRDO project\\project\\Feature_Fusion\\RGB",
+    "G:\\DRDO project\\project\\Feature_Fusion",
+    "G:\\DRDO project\\project\\Feature_Fusion\\04_Deep_Feature_Fusion"
+  ],
+  "ir_dirs": [
+    "G:\\DRDO project\\project\\Feature_Fusion\\IR",
+    "G:\\DRDO project\\project\\Feature_Fusion",
+    "G:\\DRDO project\\project\\Feature_Fusion\\04_Deep_Feature_Fusion"
+  ]
+}

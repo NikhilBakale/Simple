@@ -1,0 +1,5 @@
+technique,objects_rgb,objects_ir,objects_fused,objects_gain_vs_rgb,objects_gain_vs_ir
+deep,1.4000,1.6000,1.2000,-0.2000,-0.4000
+edge,1.0000,1.3333,1.3333,0.3333,0.0000
+segment,3.5000,3.5000,4.0000,0.5000,0.5000
+sift,0.6667,0.6667,0.6667,0.0000,0.0000
